@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login Page</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+    body {
+      background-color: #cde7fa;
+      font-family: 'Roboto', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-container {
+      background-color: #cde7fa;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 320px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .user-icon {
+      width: 70px;
+      height: 70px;
+      background-color: #1976d2;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .user-icon svg {
+      fill: white;
+      width: 40px;
+      height: 40px;
+    }
+
+    form {
+      width: 100%;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 12px 40px 12px 40px;
+      border: 1.5px solid #1976d2;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+      background: transparent;
+      color: #0b3d91;
+      box-sizing: border-box;
+      transition: border-color 0.3s ease;
+    }
+
+    .input-group input:focus {
+      border-color: #0b3d91;
+    }
+
+    .input-group svg {
+      position: absolute;
+      top: 50%;
+      left: 12px;
+      transform: translateY(-50%);
+      fill: #1976d2;
+      width: 20px;
+      height: 20px;
+    }
+
+    .input-group .show-password {
+      position: absolute;
+      top: 50%;
+      right: 12px;
+      transform: translateY(-50%);
+      cursor: pointer;
+      fill: #1976d2;
+      width: 20px;
+      height: 20px;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #0b3d91;
+      user-select: none;
+    }
+
+    .options label {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .options input[type="checkbox"] {
+      margin-right: 6px;
+      accent-color: #1976d2;
+      cursor: pointer;
+    }
+
+    .options a {
+      color: #0b3d91;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .options a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #1976d2;
+      color: white;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #0b3d91;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="user-icon" aria-label="User icon">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12zm0 2.2c-3.1 0-9.3 1.6-9.3 4.9v2.7h18.6v-2.7c0-3.3-6.2-4.9-9.3-4.9z"/>
+      </svg>
+    </div>
+
+    <form>
+      <div class="input-group">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 12c2.7 0 4.9-2.2 4.9-4.9S14.7 2.2 12 2.2 7.1 4.4 7.1 7.1 9.3 12 12 12z"/>
+          <path d="M12 14c-3.1 0-9.3 1.6-9.3 4.9v2.7h18.6v-2.7c0-3.3-6.2-4.9-9.3-4.9z"/>
+        </svg>
+        <input type="text" placeholder="Username" required />
+      </div>
+
+      <div class="input-group">
+        <svg viewBox="0 0 24 24">
+          <path d="M17 8h-1V6c0-2.2-1.8-4-4-4S8 3.8 8 6v2H7c-1.1 0-2 .9-2 2v7c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2v-7c0-1.1-.9-2-2-2zm-5 7c-1.1 0-2-.9-2-2h4c0 1.1-.9 2-2 2zm2-7h-4V6c0-1.1.9-2 2-2s2 .9 2 2v2z"/>
+        </svg>
+        <input type="password" id="password" placeholder="Password" required />
+        <svg id="togglePassword" class="show-password" viewBox="0 0 24 24" title="Show/hide password">
+          <path d="M12 5c-7.633 0-11 7-11 7s3.367 7 11 7 11-7 11-7-3.367-7-11-7zm0 12c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+          <circle cx="12" cy="12" r="2.5"/>
+        </svg>
+      </div>
+
+      <div class="options">
+        <
